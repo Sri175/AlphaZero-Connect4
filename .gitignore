@@ -302,6 +302,7 @@ tramp
 full_project_context.txt
 context.txt
 project_summary.txt
+generate_context.py
 
 # Temporary test files
 test_*
