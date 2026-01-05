@@ -1,0 +1,349 @@
+# Connect4 AI Project - Git Ignore File
+
+# ============================================================================
+# Python
+# ============================================================================
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+python/venv/
+python/env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+python/__pycache__/
+python/*/__pycache__/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ============================================================================
+# Machine Learning / AI Models
+# ============================================================================
+
+# PyTorch model files
+*.pt
+*.pth
+model_checkpoint.pt
+final_model.pt
+grandmaster_model.pt
+best_model.pt
+checkpoint_*.pt
+
+# ONNX model files (keep the main ones, ignore temporary/backup ones)
+# models/best_model.onnx - Keep this one
+# models/best_model.onnx.data - Keep this one
+temp_model.onnx
+backup_*.onnx
+test_*.onnx
+*_temp.onnx
+
+# Training logs and outputs
+logs/
+runs/
+tensorboard_logs/
+training_logs/
+*.log
+
+# Training data and temporary files
+training_data/
+temp_data/
+cache/
+.cache/
+
+# Model checkpoints and temporary saves
+checkpoints/
+saves/
+tmp/
+
+# ============================================================================
+# C++ / Build Files
+# ============================================================================
+
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+connect4_bot
+connect4_bot.exe
+cpp/connect4_bot.exe
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.docstates
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# ============================================================================
+# External Libraries (Downloaded)
+# ============================================================================
+
+# ONNX Runtime (downloaded library - too large for git)
+lib/onnxruntime/
+!lib/onnxruntime/.gitkeep
+
+# Other external libraries
+lib/*/
+!lib/.gitkeep
+
+# ============================================================================
+# System Files
+# ============================================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================================================
+# IDE and Editor Files
+# ============================================================================
+
+# JetBrains IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ============================================================================
+# Project Specific
+# ============================================================================
+
+# Generated context files
+full_project_context.txt
+context.txt
+project_summary.txt
+
+# Temporary test files
+test_*
+temp_*
+scratch_*
+
+# Configuration files with sensitive data
+config.json
+secrets.json
+.env
+.env.local
+
+# Backup files
+*.bak
+*.backup
+*_backup
+backup_*
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================================================
+# Keep These Files (Exceptions)
+# ============================================================================
+
+# Keep essential model files (uncomment if you want to include them)
+# !models/best_model.onnx
+# !models/best_model.onnx.data
+
+# Keep essential documentation
+!README.md
+!TECHNICAL_DOCS.md
+!requirements.txt
+!CMakeLists.txt
+
+# Keep source code
+!cpp/src/
+!cpp/include/
+!python/*.py
+
+# Keep directory structure markers
+!.gitkeep
